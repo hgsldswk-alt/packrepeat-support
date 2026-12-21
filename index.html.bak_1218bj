@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pack &amp; Repeat Support · 打包清单 · 旅の持ち物リスト</title>
+  <style>
+    :root { color-scheme: light; --paper:#f3f6fa; --ink:#23395b; --accent:#3c5880; --link:#304c73; --line:#d6e0ed; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.65 system-ui,sans-serif; }
+    main { width:min(100% - 2.5rem, 47rem); margin:3rem auto; }
+    h1 { margin:0; font-size:clamp(2rem, 6vw, 3.3rem); line-height:1.1; }
+    h2 { margin:1.4rem 0 .45rem; line-height:1.2; }
+    h3 { margin-bottom:.25rem; }
+    p,ul { margin:.25rem 0 .75rem; }
+    nav { display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; }
+    nav a { display:inline-flex; align-items:center; min-height:44px; }
+    a { color:var(--link); text-underline-offset:.16em; }
+    a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    section { padding:1.15rem 0; border-top:1px solid var(--line); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Pack &amp; Repeat</h1>
+    <nav aria-label="Languages">
+      <a href="#en" lang="en">English</a>
+      <a href="#zh-hans" lang="zh-Hans">简体中文</a>
+      <a href="#zh-hant" lang="zh-Hant">繁體中文</a>
+      <a href="#ja" lang="ja">日本語</a>
+    </nav>
+  </header>
+
+  <section id="en" lang="en">
+    <h2>Help</h2>
+    <ul>
+      <li>Start a trip with a template, such as weekend travel, business or camping. Review the items and tap each one as you pack it.</li>
+      <li>After the trip, open the review, add anything you forgot and mark unused items as optional or remove them. The template carries the changes into your next trip.</li>
+      <li>Use the share screen to make a packing card. If someone sends you a template code, import it and check the items before using it.</li>
+      <li>The free version supports two active templates and packing and review for the current trip. Premium adds unlimited templates, merged lists, packing lists by traveler, departure reminders and full trip history.</li>
+      <li>Buy Premium once in Settings › Unlock Premium. On a new iPhone, use the original Apple Account and tap Restore purchase in Settings.</li>
+    </ul>
+    <h3 id="privacy">Privacy</h3>
+    <p>Templates, trips, checklists and review notes are stored on your iPhone. The app has no account, ads or usage analytics, and does not send your content or usage data to us. It uses no third-party SDKs.</p>
+    <p>If you turn on departure reminders and grant permission, the app uses the date and reminder time on your iPhone to schedule local notifications.</p>
+    <p>When you export or share, iOS passes the content to the destination you choose. Purchases are handled by Apple.</p>
+    <p>For help or privacy questions, email <a href="mailto:2522855586@qq.com">2522855586@qq.com</a>.</p>
+  </section>
+
+  <section id="zh-hans" lang="zh-Hans">
+    <h2>打包清单帮助</h2>
+    <ul>
+      <li>用周末、出差或露营等模板建立行程，核对清单，每收好一件就点一下。</li>
+      <li>回程后打开复盘，补上忘带的物品，把没用上的设为可选或移除。下次可直接用更新过的模板。</li>
+      <li>从分享界面生成打包卡。收到模板口令时，可以先导入，再核对物品后使用。</li>
+      <li>免费版可启用两套模板，并完成当前行程的打包和复盘。高级版支持不限模板、合并清单、按同行人分清单、出发提醒和完整历史。</li>
+      <li>在「设置 › 解锁高级版」一次买断。换新 iPhone 后，用原 Apple 账户在设置中点「恢复购买」。</li>
+    </ul>
+    <h3 id="privacy-zh-hans">隐私政策</h3>
+    <p>模板、行程、清单和复盘记录保存在你的 iPhone。 App 无需注册，无广告和使用统计，也不会向我们发送你的内容或使用数据。未接入第三方 SDK。</p>
+    <p>开启出发提醒并授权后，App 根据你设置的日期和时间在 iPhone 本机安排通知。</p>
+    <p>导出或分享时，iOS 会将内容交给你选定的位置或服务。购买由 Apple 处理。</p>
+    <p>如需帮助或有隐私问题，请发邮件至 <a href="mailto:2522855586@qq.com">2522855586@qq.com</a>。</p>
+  </section>
+
+  <section id="zh-hant" lang="zh-Hant">
+    <h2>行李打包清單使用說明</h2>
+    <ul>
+      <li>用週末、出差或露營等範本建立行程，核對清單，每收好一件就點一下。</li>
+      <li>回程後開啟回顧，補上忘帶的物品，把未用到的項目設為選帶或移除。下次可直接使用更新後的範本。</li>
+      <li>從分享畫面產生打包卡。收到範本代碼時，可以先匯入，再核對物品後使用。</li>
+      <li>免費版可啟用兩套範本，並完成目前行程的打包及回顧。進階版支援無上限範本、合併清單、按同行者分清單、出發提醒與完整歷史。</li>
+      <li>在「設定 › 解鎖進階版」一次買斷。換新 iPhone 後，使用原本的 Apple 帳號，在設定中點選「回復購買」。</li>
+    </ul>
+    <h3 id="privacy-zh-hant">隱私權政策</h3>
+    <p>範本、行程、清單與回顧紀錄儲存在你的 iPhone。 App 無須註冊，沒有廣告或使用分析，也不會將你的內容或使用資料傳送給我們。未接入第三方 SDK。</p>
+    <p>開啟出發提醒並授權後，App 會依你設定的日期與時間在 iPhone 本機排程通知。</p>
+    <p>匯出或分享時，iOS 會將內容交給你選擇的位置或服務。購買由 Apple 處理。</p>
+    <p>如需協助或有隱私權問題，請寄信至 <a href="mailto:2522855586@qq.com">2522855586@qq.com</a>。</p>
+  </section>
+
+  <section id="ja" lang="ja">
+    <h2>旅の持ち物リストの使い方</h2>
+    <ul>
+      <li>週末旅行、出張、キャンプなどのテンプレートから旅行を作成します。リストを確認し、荷造りを終えた項目を順にタップします。</li>
+      <li>帰宅後は振り返りを開き、忘れたものを追加し、使わなかったものは任意にするか削除します。更新したテンプレートは次回の旅行に使えます。</li>
+      <li>共有画面から荷造りカードを作れます。テンプレートコードを受け取ったときは、読み込んで項目を確認してから使います。</li>
+      <li>無料版ではテンプレート2件を有効にでき、現在の旅行の荷造りと振り返りができます。プレミアムではテンプレートの件数制限がなくなり、リストの統合、同行者別のリスト、出発のリマインダー、すべての旅行履歴が使えます。</li>
+      <li>「設定 › プレミアムを解除」から買い切りで購入できます。新しい iPhone では購入時と同じ Apple Account を使い、「設定」で「購入を復元」をタップします。</li>
+    </ul>
+    <h3 id="privacy-ja">プライバシーポリシー</h3>
+    <p>テンプレート、旅行、持ち物リスト、振り返りの記録は iPhone に保存されます。 アプリのアカウント登録は不要です。広告や利用状況の分析はなく、コンテンツや利用データを当方に送信しません。サードパーティ SDK は使用していません。</p>
+    <p>出発のリマインダーをオンにして通知を許可すると、設定した日付と時刻をもとに iPhone 内で通知を予約します。</p>
+    <p>書き出しや共有を行うと、iOS が指定された保存先やサービスにデータを渡します。購入は Apple が処理します。</p>
+    <p>使い方やプライバシーに関するご質問は、<a href="mailto:2522855586@qq.com">2522855586@qq.com</a> までメールでお問い合わせください。</p>
+  </section>
+</main>
+</body>
+</html>
